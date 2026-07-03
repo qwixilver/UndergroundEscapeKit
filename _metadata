@@ -2,6 +2,6 @@
   "name": "undergroundescapekit",
   "friendlyName": "Underground Escape Kit",
   "author": "Ron Hoffecker / ChatGPT",
-  "version": "1.2.0",
-  "description": "Adds a cheap, single-use craftable item that beams the player back to their ship from underground. Crafted at the Foraging Table or Agricultural Station on the Hunting tab."
+  "version": "1.2.1",
+  "description": "Adds a cheap, single-use craftable item that beams the player back to their ship from underground. Crafted at the Foraging Table or Agricultural Station on the Hunting tab. Updated with custom teleport-beacon icon."
 }
