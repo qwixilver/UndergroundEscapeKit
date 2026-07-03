@@ -1,8 +1,9 @@
-Underground Escape Kit v1.1.0
+Underground Escape Kit v1.2.0
 
 Install:
-Place this folder at:
-  Starbound/mods/UndergroundEscapeKit
+  Delete any old UndergroundEscapeKit folder first.
+  Place this folder at:
+    Starbound/mods/UndergroundEscapeKit
 
 Crafting:
   Foraging Table > Hunting tab
@@ -12,10 +13,25 @@ Cost:
   100 pixels
   10 Timber
 
-Notes:
-- Timber's display name is "Timber", but its internal item ID is "darkwoodmaterial".
-- Existing characters should learn the recipe after picking up/crafting Timber once after the mod is installed.
-- If you want to test the item directly, use:
+Existing character note:
+  Existing characters do not always receive new defaultBlueprints retroactively.
+  After installing, pick up fresh Timber or a fresh Wooden Log to learn the recipe.
+  If you want to force-learn it immediately, use this once:
+
+    /admin
+    /spawnitem undergroundescapekit-recipe
+    /admin
+
+  Then use the blueprint item that appears.
+
+Testing:
+  To test the item itself:
+
     /admin
     /spawnitem undergroundescapekit
     /admin
+
+Technical notes:
+  Timber's display name is "Timber", but its internal item ID is "darkwoodmaterial".
+  Wooden Log's internal item ID is "logblock".
+  The Foraging Table hunting tab uses recipe groups: craftingfarm, hunting.
