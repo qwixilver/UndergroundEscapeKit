@@ -1,0 +1,33 @@
+{
+  "itemName" : "undergroundescapekit",
+  "price" : 100,
+  "maxStack" : 999,
+  "rarity" : "Common",
+  "category" : "tool",
+  "description" : "A cheap emergency beacon. Single-use. Beams you back to your ship when the tunnel gets too deep.",
+  "shortdescription" : "Underground Escape Kit",
+  "tooltipKind" : "base",
+  "twoHanded" : false,
+  "itemTags" : [ "tool", "survival", "hunting" ],
+
+  "inventoryIcon" : "undergroundescapekit.png",
+  "animation" : "/items/active/unsorted/filledcapturepod/filledcapturepod.animation",
+  "animationParts" : {
+    "filledcapturepod" : "undergroundescapekit.png"
+  },
+  "animationCustom" : { },
+
+  "scripts" : [ "/items/active/undergroundescapekit/undergroundescapekit.lua" ],
+  "activationCooldown" : 0.25,
+  "warpTarget" : "OwnShip",
+  "warpAnimation" : "beam",
+
+  "stances" : {
+    "idle" : {
+      "armRotation" : -20,
+      "animationState" : { "weapon" : "visible" },
+      "allowRotate" : true,
+      "allowFlip" : true
+    }
+  }
+}
