@@ -1,0 +1,4 @@
+*.pak
+*.log
+.DS_Store
+Thumbs.db
