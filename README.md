@@ -2,7 +2,9 @@
 
 A lightweight Starbound quality-of-life mod that adds a single-use emergency teleport beacon for escaping deep underground and returning to your own ship. No additional mods are required.
 
-![Underground Escape Kit cover](artwork/UndergroundEscapeKit-Workshop-512.jpg)
+[![Underground Escape Kit cover](artwork/UndergroundEscapeKit-Workshop-512.jpg)](artwork/UndergroundEscapeKit-Cover.png)
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866593487) · [GitHub Releases](https://github.com/qwixilver/UndergroundEscapeKit/releases)
 
 ## Crafting and use
 
@@ -17,7 +19,7 @@ Existing characters can learn the recipe by picking up fresh Timber or Wooden Lo
 
 ## Installation
 
-Download the ZIP from [Releases](https://github.com/qwixilver/UndergroundEscapeKit/releases). Extract the `UndergroundEscapeKit` directory into Starbound's `mods` folder and restart the game. On Windows with the default Steam library, this is `C:\Program Files (x86)\Steam\steamapps\common\Starbound\mods\`.
+Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866593487) when the listing is available, or download the ZIP from [Releases](https://github.com/qwixilver/UndergroundEscapeKit/releases). Extract the `UndergroundEscapeKit` directory into Starbound's `mods` folder and restart the game. On Windows with the default Steam library, this is `C:\Program Files (x86)\Steam\steamapps\common\Starbound\mods\`.
 
 Install only one copy, either manually or through the Workshop. Remove an older manual version before upgrading.
 
@@ -36,4 +38,4 @@ Public release v1.0.0 contains the original completed mod build, whose internal 
 
 ## Steam Workshop
 
-Workshop link will be added after the first upload is complete.
+[Underground Escape Kit on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866593487)
